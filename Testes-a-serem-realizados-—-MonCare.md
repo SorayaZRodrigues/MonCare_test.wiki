@@ -1,5 +1,5 @@
 Objetivo
-Documentar os testes planejados para validar a API e o frontend do MonCare, usando as tecnologias estudadas no curso de QA Tester.
+Documentar os testes planejados para validar a API e o frontend do MonCare, usando as tecnologias estudadas no curso de Mentoria de QA Tester.
 
 1. Testes manuais
 
